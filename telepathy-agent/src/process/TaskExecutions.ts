@@ -4,7 +4,7 @@ import { Auth } from "./Auth";
 import { TaskExecution } from "../common-model/TaskExecution";
 import { TaskExecutionStatus } from "../common-model/TaskExecutionStatus";
 import { ChildProcess, exec } from "child_process";
-import type { Span } from "@opentelemetry/sdk-trace-base";
+import type { Span } from "@opentelemetry/sdk-trace";
 import { SpanStatusCode } from "@opentelemetry/api";
 import { Config } from "../Config";
 import { OTelLogger, OTelTracer } from "../OTelContext";

@@ -1,3 +1,11 @@
+import { beforeEach } from "vitest";
+import { clearConfigEnvironment } from "@devopsplaybook.io/common-utils/test-environment";
+
+clearConfigEnvironment();
+beforeEach(() => {
+  clearConfigEnvironment();
+});
+
 // Node 26 exposes an undefined `localStorage` global that shadows the DOM one
 // provided by happy-dom, so the tests install an in-memory implementation.
 class MemoryStorage implements Storage {

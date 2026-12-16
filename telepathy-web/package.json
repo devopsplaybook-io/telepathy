@@ -10,6 +10,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
+    "@devopsplaybook.io/common-utils": "^2.24.0",
     "@vite-pwa/nuxt": "^0.9.1",
     "@vitejs/plugin-vue": "^5.1.2",
     "@vue/test-utils": "^2.5.1",
