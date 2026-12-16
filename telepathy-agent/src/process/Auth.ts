@@ -1,6 +1,6 @@
 import { SpanStatusCode } from "@opentelemetry/api";
 import { StandardTracer } from "@devopsplaybook.io/otel-utils";
-import type { Span } from "@opentelemetry/sdk-trace-base";
+import type { Span } from "@opentelemetry/sdk-trace";
 import axios from "axios";
 import { Config } from "../Config";
 import { OTelLogger, OTelTracer } from "../OTelContext";

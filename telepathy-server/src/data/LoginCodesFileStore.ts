@@ -106,8 +106,11 @@ export class LoginCodesFileStore implements LoginCodesStore {
       ) {
         return { ok: false, reason: "conflict" };
       }
+      const now = input.now ?? input.createdAt;
       if (
-        rows.filter((row) => row.status === "pending").length >= input.maxPending
+        rows.filter(
+          (row) => row.status === "pending" && row.expiresAt > now
+        ).length >= input.maxPending
       ) {
         return { ok: false, reason: "pending_cap" };
       }
